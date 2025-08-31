@@ -1,0 +1,1 @@
+# smart_note_app_flutter_project
